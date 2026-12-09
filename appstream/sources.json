@@ -1,14 +1,14 @@
 {
   "nixos-unstable": {
-    "release": "nixos-unstable-20261203-054956",
-    "revision": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-    "url": "https://github.com/concur1/nixos-appstream-data/releases/download/nixos-unstable-20261203-054956/nixos-unstable.tar.gz",
-    "hash": "sha256-24gmxLh0R6JxZqmqEes6eoDa32ds3JJvhIren8oLcVY="
+    "release": "nixos-unstable-20261209-210243",
+    "revision": "f13cc2263db2091fb4650f8029eb334455cbde33",
+    "url": "https://github.com/concur1/nixos-appstream-data/releases/download/nixos-unstable-20261209-210243/nixos-unstable.tar.gz",
+    "hash": "sha256-VvRzdJg/N4d6pNUcBK5YLsOolR/jmDon1Z5OC9dQeK4="
   },
   "nixos-unstable-unfree": {
-    "release": "nixos-unstable-unfree-20261203-054952",
-    "revision": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-    "url": "https://github.com/concur1/nixos-appstream-data/releases/download/nixos-unstable-unfree-20261203-054952/nixos-unstable-unfree.tar.gz",
-    "hash": "sha256-IlpyP2ICADYIKsDfzbunhdTODhXpqp+N+mxDNbNCktM="
+    "release": "nixos-unstable-unfree-20261209-210238",
+    "revision": "f13cc2263db2091fb4650f8029eb334455cbde33",
+    "url": "https://github.com/concur1/nixos-appstream-data/releases/download/nixos-unstable-unfree-20261209-210238/nixos-unstable-unfree.tar.gz",
+    "hash": "sha256-W6BziGpVLXm/X4+gbkJaqLpzkcyFoS+JFiXHySkTMLg="
   }
 }
